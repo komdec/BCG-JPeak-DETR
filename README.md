@@ -10,3 +10,4 @@ This repository provides the full implementation of the methods described in our
 ## Dataset 
 The dataset has already been made publicly available via IEEE DataPort: 
 https://ieee-dataport.org/documents/pillow-based-ballistocardiography-and-ecg-dataset-manual-j-peak-annotations-sleep
+The dataset and code are released to support reproducible research in ballistocardiography-based cardiac monitoring.
